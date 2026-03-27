@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1xqqvxmjmbj4"]
+
+[ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="1_coxm1"]
+[ext_resource type="Script" uid="uid://q6utanin5cel" path="res://scripts/label.gd" id="1_ywwlr"]
+
+[node name="LifeCounter" type="MarginContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_coxm1")
+theme_override_font_sizes/font_size = 30
+script = ExtResource("1_ywwlr")

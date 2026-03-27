@@ -1,7 +1,22 @@
-[gd_scene format=3 uid="uid://pwc45rdux5bv"]
+[gd_scene load_steps=4 format=3 uid="uid://pwc45rdux5bv"]
 
 [ext_resource type="Texture2D" uid="uid://cebe4q7wt0p7f" path="res://assets/Keanu.png" id="1"]
+[ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="2_5cu5q"]
+[ext_resource type="Script" uid="uid://dqsqba4y5jo2m" path="res://scenes/return.gd" id="3_87fsr"]
 
-[node name="Win Screen" type="Sprite2D" unique_id=1530643739]
+[node name="Win Screen" type="Sprite2D"]
 position = Vector2(512.329, 294.151)
 texture = ExtResource("1")
+
+[node name="Return" type="LinkButton" parent="."]
+offset_left = -438.32898
+offset_top = 59.849
+offset_right = -240.32898
+offset_bottom = 102.849
+theme_override_fonts/font = ExtResource("2_5cu5q")
+theme_override_font_sizes/font_size = 50
+text = "Return"
+script = ExtResource("3_87fsr")
+scene_to_load = "main_menu"
+
+[connection signal="pressed" from="Return" to="Return" method="_on_pressed"]
